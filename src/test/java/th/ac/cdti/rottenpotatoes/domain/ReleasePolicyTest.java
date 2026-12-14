@@ -7,7 +7,6 @@ import java.time.LocalDate;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-/** Black-box tests written from the Javadoc contract of ReleasePolicy, boundary values first. */
 class ReleasePolicyTest {
 
   private static final LocalDate MPAA_START = LocalDate.of(1968, 11, 1);
@@ -59,4 +58,5 @@ class ReleasePolicyTest {
     assertThatThrownBy(() -> ReleasePolicy.isAllowed(null, Rating.G))
         .isInstanceOf(NullPointerException.class);
   }
+
 }

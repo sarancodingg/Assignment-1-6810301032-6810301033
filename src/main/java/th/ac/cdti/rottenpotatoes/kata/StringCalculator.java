@@ -1,9 +1,14 @@
 package th.ac.cdti.rottenpotatoes.kata;
 
+import java.util.ArrayList;
+import java.util.List;
+
+/** String calculator kata: sums the numbers in a string separated by commas or newlines. */
 public final class StringCalculator {
 
   private StringCalculator() {}
-/**
+
+  /**
    * Sums the numbers in {@code numbers}.
    *
    * @param numbers zero or more integers separated by a comma or a newline
@@ -13,23 +18,23 @@ public final class StringCalculator {
    *     number, for example {@code "negatives not allowed: -2, -3"}
    * @throws NumberFormatException if a token is not an integer
    */
-public static int add(String numbers) {
-  if (numbers.isEmpty()) {
-    return 0;
-  }
-  int sum = 0;
-  java.util.List<String> negatives = new java.util.ArrayList<>();
-  for (String part : numbers.split("[,\n]")) {
-    int value = Integer.parseInt(part);
-    if (value < 0) {
-      negatives.add(part);
+  public static int add(String numbers) {
+    if (numbers.isEmpty()) {
+      return 0;
     }
-    sum += value;
+    int sum = 0;
+    List<String> negatives = new ArrayList<>();
+    for (String part : numbers.split("[,\n]")) {
+      int value = Integer.parseInt(part);
+      if (value < 0) {
+        negatives.add(part);
+      }
+      sum += value;
+    }
+    if (!negatives.isEmpty()) {
+      throw new IllegalArgumentException(
+          "negatives not allowed: " + String.join(", ", negatives));
+    }
+    return sum;
   }
-  if (!negatives.isEmpty()) {
-    throw new IllegalArgumentException(
-        "negatives not allowed: " + String.join(", ", negatives));
-  }
-  return sum;
-}
 }
