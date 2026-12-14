@@ -6,6 +6,8 @@ import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import java.time.LocalDate;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.CsvSource;
 
 class ReleasePolicyTest {
 
@@ -59,4 +61,13 @@ class ReleasePolicyTest {
         .isInstanceOf(NullPointerException.class);
   }
 
+  @ParameterizedTest(name = "released {0} -> rating required: {1}")
+  @CsvSource({
+      "1968-10-31, false",
+      "1968-11-01, true",
+      "1997-12-20, true"
+  })
+  void requiresRatingAtTheBoundary(LocalDate releaseDate, boolean expected) {
+    assertThat(ReleasePolicy.requiresRating(releaseDate)).isEqualTo(expected);
+  }
 }
