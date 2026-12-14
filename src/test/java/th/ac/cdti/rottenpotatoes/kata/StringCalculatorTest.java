@@ -25,13 +25,15 @@ class StringCalculatorTest {
 
   @Test
   void manyNumbersAreSummed() {
-  assertThat(StringCalculator.add("1,2,3,4")).isEqualTo(10);
+    assertThat(StringCalculator.add("1,2,3,4")).isEqualTo(10);
+
   }
 
   @Test
-  void newlineSeparatesNumbersToo() {
-   assertThat(StringCalculator.add("1\n2,3")).isEqualTo(6);
+   void newlineSeparatesNumbersToo() {
+    assertThat(StringCalculator.add("1\n2,3")).isEqualTo(6);
   }
+
   @Test
   void negativesAreRejectedWithTheList() {
     assertThatThrownBy(() -> StringCalculator.add("1,-2,-3"))
