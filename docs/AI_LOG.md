@@ -1,4 +1,3 @@
 # AI_LOG
 
-| Date | Who | Tool | What it produced | How it was verified | Kept or rejected |
-|---|---|---|---|---|---|
+| 2026-12-22 | sarancodingg and Supanut-Aunchanbud | none (instructor sample draft) | findByRating draft and 2 tests | 4 tests from the Javadoc, 3 red on the draft; mutant caught; ./mvnw -B verify green | rejected the body; kept 1 test and the @see idea |
