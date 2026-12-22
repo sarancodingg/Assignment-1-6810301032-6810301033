@@ -14,7 +14,7 @@ import th.ac.cdti.rottenpotatoes.domain.Rating;
 
 /** Step definitions for movie_filter.feature, run directly against the plain-Java domain. */
 public class MovieSteps {
-
+  private List<String> ratings;
   private final List<Movie> movies = new ArrayList<>();
   private List<String> shown;
 
@@ -39,6 +39,22 @@ public class MovieSteps {
     shown =
         new MovieCatalog(movies)
             .byRating(Rating.fromLabel(label)).stream().map(Movie::title).toList();
+  }
+  
+  /** Stores the movie titles and their ratings for the Then steps to verify. */  @When("I search movies by title {string}")
+  public void searchMoviesByTitle(String title) {
+    shown =
+        new MovieCatalog(movies)
+            .findByTitle(title).stream().map(Movie::title).toList();
+
+    ratings =
+        new MovieCatalog(movies)
+            .findByTitle(title).stream().map(movie -> movie.rating().label()).toList();
+  }
+
+  @Then("I should see the rating {string}")
+  public void shouldSeeRating(String rating) {
+    assertThat(ratings).contains(rating);
   }
 
   @When("I sort movies newest first")
