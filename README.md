@@ -16,7 +16,7 @@ Template repository for Lab L1 (310-2205 Software Engineering, semester 2/2569).
 
 ## Board
 
-[Rotten Potatoes board](วางลิงก์ board ตรงนี้)
+[Rotten Potatoes board](https://github.com/users/sarancodingg/projects/2/views/1)
 
 ## Risks
 
