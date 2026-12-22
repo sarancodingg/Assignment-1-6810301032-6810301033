@@ -78,4 +78,5 @@ Where the tools come from. ทุกรายการดาวน์โหล�
 
 ## References
 
-TODO: add the two sources after reading them, and say where each one was used.
+1. Fox, A., & Patterson, D. (2021). *Engineering Software as a Service: An Agile Approach Using Cloud Computing* (2nd ed.), pp. 209-216. Used for the SMART check of our stories, the points and the velocity.
+2. Cucumber. (2026). *Gherkin Reference*. https://cucumber.io/docs/gherkin/reference/ Used for the structure of our three feature files.
