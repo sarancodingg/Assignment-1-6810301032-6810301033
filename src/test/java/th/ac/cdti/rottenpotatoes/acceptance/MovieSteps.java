@@ -41,7 +41,8 @@ public class MovieSteps {
             .byRating(Rating.fromLabel(label)).stream().map(Movie::title).toList();
   }
   
-  /** Stores the movie titles and their ratings for the Then steps to verify. */  @When("I search movies by title {string}")
+  /** Stores the movie titles and their ratings for the Then steps to verify. */  
+  @When("I search movies by title {string}")
   public void searchMoviesByTitle(String title) {
     shown =
         new MovieCatalog(movies)
