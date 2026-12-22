@@ -14,6 +14,20 @@ Template repository for Lab L1 (310-2205 Software Engineering, semester 2/2569).
 
 (Sign in, use this template to create `rottenpotatoes-<student id>` under your own account, clone it in IntelliJ IDEA, run `./mvnw -B verify`, then follow the L1 slides.)
 
+## Board
+
+[Rotten Potatoes board](วางลิงก์ board ตรงนี้)
+
+## Risks
+
+Last updated: 2026-12-23
+
+| # | Risk | Likelihood | Impact | Mitigation |
+|---|---|---|---|---|
+| 1 | The customer has not confirmed the stories, so we may build the wrong thing | High | High | Meet the customer before writing code and record the date of confirmation |
+| 2 | Midterm exams on 13-14 January leave too little time | High | Medium | Finish the top two stories first: filter and search |
+| 3 | We rely on AI too much and cannot explain our own code | Medium | High | Write the code and tests ourselves, then explain them to each other |
+
 ## วิธี build
 
 How to build. Requires JDK 25 (check with `java -version`).
