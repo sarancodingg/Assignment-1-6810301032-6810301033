@@ -8,3 +8,4 @@
 | 2026-12-23 | sarancodingg and Supanut-Aunchanbud | Claude Code | suggested risks and worded the risk table; we chose the three risks | read by both | kept 3 of 5 risks |
 | 2026-12-23 | sarancodingg and Supanut-Aunchanbud | Claude Code | drafted movie_search.feature from issue #4; explained the step definitions with fill-in templates and fixed their indentation | we wrote the steps; 2 scenarios red, then green; ./mvnw -B verify green | kept; step wording changed to ours |
 | 2026-12-23 | sarancodingg and Supanut-Aunchanbud | Claude Code | drafted the README summary, velocity and AI use sections; added arrows, labels and the text Rating: R to our three hand-drawn storyboards | read by both | kept |
+| 2026-12-23 | sarancodingg and Supanut-Aunchanbud | Claude Code | suggested the customer questions; translated the answers into docs/vision.md and updated the README | TODO | TODO |

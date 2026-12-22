@@ -14,7 +14,7 @@ The full vision is in [docs/vision.md](docs/vision.md).
 
 What Iteration 0 has so far:
 
-- 6 user stories with points and an order, on the board below. The customer has not confirmed them yet.
+- 6 user stories with points and an order, on the board below. The customer confirmed all six.
 - 3 Lo-Fi storyboards in [docs/lofi](docs/lofi): search, filter and stars.
 - 3 feature files, each with a happy and a sad path, that run in CI on plain Java classes:
   [filter](src/test/resources/features/movie_filter.feature),
@@ -39,11 +39,11 @@ Velocity counts only the stories that the customer has accepted, so it is 0 unti
 
 Last updated: 2026-12-23
 
-| # | Risk | Likelihood | Impact | Mitigation |
-|---|---|---|---|---|
-| 1 | The customer has not confirmed the stories, so we may build the wrong thing | High | High | Meet the customer before writing code and record the date of confirmation |
-| 2 | Midterm exams on 13-14 January leave too little time | High | Medium | Finish the top two stories first: filter and search |
-| 3 | We rely on AI too much and cannot explain our own code | Medium | High | Write the code and tests ourselves, then explain them to each other |
+| # | Risk | Likelihood | Impact | Mitigation | Owner |
+|---|---|---|---|---|---|
+| 1 | The customer confirmed the stories but has not tried the working features, so they may still not fit | High | High | Show the customer the working features and record what they accept | Supanut-Aunchanbud |
+| 2 | Midterm exams on 13-14 January leave too little time | High | Medium | Finish the top two stories first: filter and stars | sarancodingg |
+| 3 | We rely on AI too much and cannot explain our own code | Medium | High | Write the code and tests ourselves, then explain them to each other | both |
 
 ## วิธี build
 
